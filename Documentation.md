@@ -87,14 +87,3 @@ The LightGBM-based regression pipeline achieves **48% SMAPE** on the test set, s
 The model provides a strong foundation for future improvements including multimodal features (text + images), advanced NLP embeddings, and ensemble methods.
 
 ---
-
-## Appendix
-
-### A. Code Artefacts
-Complete code directory (train_baseline.ipynb and helper files):  
-[Upload your notebook/code ZIP to Google Drive and paste link here]
-
-### B. Additional Results
-- Validation across 5 folds showed consistent convergence between 350–400 boosting rounds
-- Early stopping improved training efficiency by approximately 30%
-- Model demonstrates robust performance across different product categories
