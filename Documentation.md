@@ -1,7 +1,7 @@
 # ML Challenge 2025: Smart Product Pricing Solution
 
 **Team Name:** Team Avenger  
-**Team Members:** Yash Chauhan  
+**Team Members:** Yash Chauhan, Siddhant, Mehul, Abhishek   
 
 ---
 
