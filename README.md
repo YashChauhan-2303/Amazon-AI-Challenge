@@ -1,10 +1,18 @@
-# ML Challenge 2025 Problem Statement
+# ML Challenge 2025 - Smart Product Pricing
 
-## Smart Product Pricing Challenge
+## Competition Results
 
-In e-commerce, determining the optimal price point for products is crucial for marketplace success and customer satisfaction. Your challenge is to develop an ML solution that analyzes product details and predict the price of the product. The relationship between product attributes and pricing is complex - with factors like brand, specifications, product quantity directly influence pricing. Your task is to build a model that can analyze these product details holistically and suggest an optimal price.
+**Best Rank: 318 | Final Rank: Under 500 / 10,000+ Teams**
 
-### Data Description:
+---
+
+## Problem Statement
+
+### Smart Product Pricing Challenge
+
+In e-commerce, determining the optimal price point for products is crucial for marketplace success and customer satisfaction. This challenge involves developing a machine learning solution that analyzes product details to predict product pricing. The relationship between product attributes and pricing is complex, with factors such as brand, specifications, and product quantity directly influencing pricing decisions. The objective is to build a model that can analyze product details holistically and predict optimal pricing.
+
+### Data Description
 
 The dataset consists of the following columns:
 
@@ -15,21 +23,21 @@ The dataset consists of the following columns:
    To download images use `download_images` function from `src/utils.py`. See sample code in `src/test.ipynb`.
 4. **price:** Price of the product (Target variable - only available in training data)
 
-### Dataset Details:
+### Dataset Details
 
 - **Training Dataset:** 75k products with complete product details and prices
 - **Test Set:** 75k products for final evaluation
 
-### Output Format:
+### Output Format
 
 The output file should be a CSV with 2 columns:
 
 1. **sample_id:** The unique identifier of the data sample. Note the ID should match the test record sample_id.
 2. **price:** A float value representing the predicted price of the product.
 
-Note: Make sure to output a prediction for all sample IDs. If you have less/more number of output samples in the output file as compared to test.csv, your output won't be evaluated.
+Note: Ensure predictions are provided for all sample IDs. If the output file contains fewer or more samples than test.csv, the submission will not be evaluated.
 
-### File Descriptions:
+### File Descriptions
 
 *Source files*
 
@@ -43,17 +51,17 @@ Note: Make sure to output a prediction for all sample IDs. If you have less/more
 3. **dataset/sample_test.csv:** Sample test input file.
 4. **dataset/sample_test_out.csv:** Sample outputs for sample_test.csv. The output for test.csv must be formatted in the exact same way. Note: The predictions in the file might not be correct
 
-### Constraints:
+### Constraints
 
-1. You will be provided with a sample output file. Format your output to match the sample output file exactly. 
+1. Output format must match the provided sample output file exactly.
 
 2. Predicted prices must be positive float values.
 
-3. Final model should be a MIT/Apache 2.0 License model and up to 8 Billion parameters.
+3. Final model must use MIT/Apache 2.0 licensed models with up to 8 billion parameters.
 
-### Evaluation Criteria:
+### Evaluation Criteria
 
-Submissions are evaluated using **Symmetric Mean Absolute Percentage Error (SMAPE)**: A statistical measure that expresses the relative difference between predicted and actual values as a percentage, while treating positive and negative errors equally.
+Submissions are evaluated using **Symmetric Mean Absolute Percentage Error (SMAPE)**: a statistical measure that expresses the relative difference between predicted and actual values as a percentage, treating positive and negative errors equally.
 
 **Formula:**
 ```
@@ -65,27 +73,28 @@ SMAPE = |100-120| / ((|100| + |120|)/2) * 100% = 18.18%
 
 **Note:** SMAPE is bounded between 0% and 200%. Lower values indicate better performance.
 
-### Leaderboard Information:
+### Leaderboard Information
 
-- **Public Leaderboard:** During the challenge, rankings will be based on 25K samples from the test set to provide real-time feedback on your model's performance.
-- **Final Rankings:** The final decision will be based on performance on the complete 75K test set along with provided documentation of the proposed approach by the teams.
+- **Public Leaderboard:** Rankings during the challenge are based on 25,000 samples from the test set to provide real-time feedback on model performance.
+- **Final Rankings:** Final decisions are based on performance across the complete 75,000 test set along with provided documentation of the proposed approach.
 
-### Submission Requirements:
+### Submission Requirements
 
-1. Upload a `test_out.csv` file in the Portal with the exact same formatting as `sample_test_out.csv`
+1. Upload a `test_out.csv` file in the portal with the exact same formatting as `sample_test_out.csv`
 
-2. All participating teams must also provide a 1-page document describing:
+2. Provide a 1-page document describing:
    - Methodology used
    - Model architecture/algorithms selected
    - Feature engineering techniques applied
    - Any other relevant information about the approach
+   
    Note: A sample template for this documentation is provided in Documentation_template.md
 
-### **Academic Integrity and Fair Play:**
+### Academic Integrity and Fair Play
 
 **⚠️ STRICTLY PROHIBITED: External Price Lookup**
 
-Participants are **STRICTLY NOT ALLOWED** to obtain prices from the internet, external databases, or any sources outside the provided dataset. This includes but is not limited to:
+Participants are **strictly prohibited** from obtaining prices from the internet, external databases, or any sources outside the provided dataset. This includes but is not limited to:
 - Web scraping product prices from e-commerce websites
 - Using APIs to fetch current market prices
 - Manual price lookup from online sources
@@ -95,12 +104,20 @@ Participants are **STRICTLY NOT ALLOWED** to obtain prices from the internet, ex
 - All submitted approaches, methodologies, and code pipelines will be thoroughly reviewed and verified
 - Any evidence of external price lookup or data augmentation from internet sources will result in **immediate disqualification**
 
-**Fair Play:** This challenge is designed to test your machine learning and data science skills using only the provided training data. External price lookup defeats the purpose of the challenge.
+**Fair Play:** This challenge is designed to test machine learning and data science skills using only the provided training data.
 
+---
 
-### Tips for Success:
+## Repository Structure
 
-- Consider both textual features (catalog_content) and visual features (product images)
-- Explore feature engineering techniques for text and image data
-- Consider ensemble methods combining different model types
-- Pay attention to outliers and data preprocessing
+- **src/utils.py** - Helper functions for image downloading and data processing
+- **sample_code.py** - Reference implementation for output file generation
+- **dataset/** - Training and test datasets
+- **Documentation_template.md** - Template for methodology documentation
+
+## Key Technical Considerations
+
+- Multimodal approach: Combine textual features (catalog_content) and visual features (product images)
+- Feature engineering techniques for both text and image data
+- Ensemble methods combining different model architectures
+- Robust preprocessing and outlier handling strategies
